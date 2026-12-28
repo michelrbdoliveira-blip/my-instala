@@ -1,6 +1,7 @@
 # MY INSTALA
 
-Instale aplicativos na sua TV Android pela rede de casa, sem pendrive.
+Instale aplicativos na sua TV Android pela rede de casa, sem pendrive,
+ou direto da pasta Downloads pelo gerenciador dentro do próprio app.
 
 O MY INSTALA mostra um QR Code na TV. Você lê com o celular, escolhe o
 aplicativo (.apk) ou cola um link, e ele chega na TV para você confirmar
@@ -15,6 +16,15 @@ com o controle. Nada instala sem a sua confirmação na TV.
 4. Acompanhe o envio no celular e na TV.
 5. Confirme a instalação com o controle na TV.
 
+## Gerenciador de arquivos
+
+O botão **Arquivos da TV** abre direto na pasta Downloads, onde o
+navegador baixou, com o aplicativo mais recente no topo. Toque num
+.apk para instalar sem sair do app. Dá para navegar pelas pastas
+comuns (Downloads, Início, Filmes, Música, Fotos e Documentos),
+ver o espaço livre e apagar arquivos com confirmação. Na primeira
+vez, o Android pede uma vez a permissão de acesso aos arquivos.
+
 ## Segurança
 
 - Funciona só na rede de casa, com código de pareamento.
@@ -26,7 +36,7 @@ com o controle. Nada instala sem a sua confirmação na TV.
 ## Requisitos
 
 - TV ou aparelho Android 7 ou superior.
-- Celular e TV na mesma rede de casa.
+- Celular e TV na mesma rede de casa (para enviar pelo celular).
 - Na primeira instalação feita pelo MY INSTALA, o Android pede uma
   vez a permissão de instalar aplicativos; o próprio app guia você.
 
