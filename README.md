@@ -32,7 +32,9 @@ com o controle. Nada instala sem a sua confirmação na TV.
 
 ## Primeira instalação
 
-Baixe o APK na página de lançamentos (Releases) direto pelo navegador
-ou pelo aplicativo de downloads da TV, permita a instalação uma vez e
-instale. Depois disso, os próximos aplicativos chegam pelo celular,
-sem pendrive.
+Na TV, abra este link curto, todo em letras minúsculas:
+
+**michelrbdoliveira-blip.github.io/my-instala**
+
+Ele baixa o aplicativo direto. Permita a instalação uma vez e instale.
+Depois disso, os próximos aplicativos chegam pelo celular, sem pendrive.
